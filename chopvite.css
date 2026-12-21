@@ -1,0 +1,5 @@
+.chopvite-screens .case-media{padding:0;overflow:hidden;background:transparent}
+.chopvite-screens .case-media img{display:block;width:100%;height:auto;border-radius:0}
+.chopvite-screens figure{margin:0}
+.chopvite-screens figure+figure{margin-top:2.5rem}
+.chopvite-screens figcaption{margin-top:1rem}

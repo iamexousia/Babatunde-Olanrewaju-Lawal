@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plan-it | Babatunde Olanrewaju Lawal</title>
+  <link rel="stylesheet" href="assets/geist.css">
+  <link rel="stylesheet" href="assets/ibm-plex-mono.css">
+  <link rel="stylesheet" href="noirak.css?v=41">
+  <link rel="stylesheet" href="sendover.css?v=70">
+<link rel='stylesheet' href='theme.css?v=54'><script src='theme.js?v=2'></script><link rel='stylesheet' href='assets/general-sans.css'></head>
+<body class="sendover plan-it">
+  <a class="skip" href="#overview">Skip to case study</a>
+  <header class="top wrap">
+    <a class="identity" href="index.html" aria-label="Babatunde Lawal home"><img src="assets/portrait.png" width="32" height="32" alt=""><span class="case-identity-name">Babatunde Olanrewaju Lawal</span></a>
+    <a class="back mono" href="index.html#work">Back to work <span aria-hidden="true">↖</span></a>
+  <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode">
+  <span class="theme-icon-moon" aria-hidden="true">☾</span>
+  <span class="theme-icon-sun" aria-hidden="true">☀</span>
+</button></header>
+  <div class="layout wrap">
+    <aside class="case-sidebar" aria-label="Project details and navigation">
+      <dl class="case-meta">
+        <div><dt>Role</dt><dd>Product Lead · UX/UI Designer · Developer</dd></div>
+        <div><dt>Timeline</dt><dd>3 weeks</dd></div>
+      </dl>
+      <nav class="contents" aria-label="On this page">
+        <a href="#overview">Overview</a>
+        <a href="#challenge">The challenge</a>
+        <a href="#approach">My approach</a>
+        <a href="#screens">Key screens</a>
+        <a href="#launch">Timeline</a>
+        <a href="#outcome">Outcome</a><a href="#takeaways">Key takeaways</a>
+      </nav>
+    </aside>
+    <main class="case-main">
+      <div class="intro">
+        <p class="breadcrumb"><a href="index.html#work">Work</a> <span aria-hidden="true">/</span> Plan-it</p>
+        <p class="case-name mono">Plan-it</p>
+        <h1 class="case-title">A mobile-first planner that helps you decide what to do next</h1>
+        <p class="standfirst">Plan your day, track your progress, and focus on one task at a time.</p>
+        <a class="plan-it-live mono" href="https://plan-it-well.vercel.app/">Open Plan-it ↗</a>
+      </div>
+      <section class="row" id="overview">
+        <h2>Overview</h2>
+        <p>Plan-it is a responsive planner for people who organize their day mainly on their phones. It works on desktop too and can be installed as a progressive web app. Saved tasks remain available offline.</p>
+      </section>
+      <section class="row" id="challenge">
+        <h2>The challenge</h2>
+        <div>
+          <p>When overdue work, scheduled commitments, and flexible tasks share one list, people have to sort through them before getting started. A completion checkbox also hides the work already done.</p>
+          <ul><li>What needs my attention?</li><li>What have I planned for today?</li><li>How far along am I?</li></ul>
+        </div>
+      </section>
+      <section class="row" id="approach">
+        <h2>My approach</h2>
+        <div class="approach">
+          <p><strong>Organize the day around decisions.</strong> Today separates Scheduled tasks from Anytime tasks. Backlogs gives overdue work a home, while the calendar supports future planning through month, week, and agenda views and lets people reschedule.</p>
+          <p><strong>Keep Today uncluttered.</strong> Search lives in Lists, where people already organize tasks. The bottom navigation’s plus button opens a dedicated form for priorities, subtasks, notes, attachments, and reminders. Tasks can be edited or deleted later.</p>
+          <p><strong>Make the app personal from the start.</strong> Onboarding greets people by name and starts with an empty plan. Pacifico headings, Outfit body text, and a purple palette give the interface its visual identity.</p>
+          <p><strong>Let people focus without losing their place.</strong> I made the timer minimizable so people can return to their plan during a session. It counts up toward an optional target and saves completed sessions. Supported devices show elapsed time and controls in the notification tray. Scheduled time tells users when to work, while the completion target captures how long they want to spend.</p>
+        </div>
+      </section>
+      <section class="case-screens" id="screens">
+        <h2>Key screens</h2>
+        <div class="plan-it-screens">
+          <figure><div class="case-media"><img src="assets/plan-it/today-hand-web.jpg" width="4500" height="3000" loading="lazy" alt="Today dashboard with daily progress and overdue, scheduled, and anytime tasks"></div><figcaption><strong>Today</strong><span>See what needs attention and what fits around the day.</span></figcaption></figure>
+          <figure><div class="case-media"><img src="assets/plan-it/backlogs-hand-web.jpg" width="4500" height="3000" loading="lazy" alt="Backlogs grouping overdue tasks by date"></div><figcaption><strong>Backlogs</strong><span>Catch up on missed work in a dedicated view.</span></figcaption></figure>
+          <figure><div class="case-media"><img src="assets/plan-it/new-task-hand-web.jpg" width="4500" height="3000" loading="lazy" alt="New task form with separate completion target and scheduled time"></div><figcaption><strong>Task creation</strong><span>Set a time, add reminders, and break work into subtasks.</span></figcaption></figure>
+          <figure><div class="case-media"><img src="assets/plan-it/task-progress-hand-web.jpg" width="4500" height="3000" loading="lazy" alt="Task detail with completed subtasks and a manual progress slider"></div><figcaption><strong>Task progress</strong><span>Record partial work as it happens.</span></figcaption></figure>
+          <figure><div class="case-media"><img src="assets/plan-it/focus-hand-web.jpg" width="4500" height="3000" loading="lazy" alt="Focus Mode timer with pause, stop and save, and minimize controls"></div><figcaption><strong>Focus Mode</strong><span>Keep a session running while checking the plan.</span></figcaption></figure>
+        </div>
+      </section>
+      <section class="row" id="launch">
+        <h2>Timeline</h2>
+        <p>I led product direction and UX/UI, defined the core flows, and built the PWA in React and JavaScript. Over three weeks, I took it from concept and UI design through development and Focus Mode iteration. Task data stays on the device, and an in-app prompt lets users choose when to refresh for an update.</p>
+      </section>
+      <section class="row" id="outcome">
+        <h2>Outcome</h2>
+        <p>Plan-it shipped as an installable web app. Today helps people choose what to do now, Backlogs surfaces missed work, and the calendar supports planning ahead.</p>
+      </section>
+      <section class="row" id="takeaways">
+        <h2>Key takeaways</h2>
+        <div><p>Navigation should reflect why someone opens the app. Catching up and planning ahead are different goals, so each needs a clear home.</p><p>Manual progress and subtasks let people record work before the whole task is finished.</p></div>
+      </section>
+      <footer class="bottom"><a class="back mono" href="index.html#work">← Back to Selected Works</a></footer>
+    </main>
+  </div>
+<script src="case-navigation.js"></script></body>
+</html>
+

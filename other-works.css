@@ -1,0 +1,72 @@
+.other-works{max-width:1600px;margin:0 auto;padding:56px var(--gutter) 80px;color:var(--ink);scroll-margin-top:40px}
+.other-works .work-header{margin-bottom:32px}
+.website-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.website-card{min-width:0;padding:20px;background:#fff;border:1px solid #00000008;border-radius:32px}
+.website-card-top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 10px 16px;font-size:13px;color:var(--muted)}
+.website-card-preview{position:relative;display:flex;align-items:flex-start;justify-content:center;overflow:hidden;background:#f3f3f1;border-radius:24px;aspect-ratio:1.25;padding:32px 22px 0}
+.website-card-preview img{display:block;width:100%;height:100%;object-fit:cover;object-position:top center;border-radius:15px 15px 0 0;box-shadow:0 0 0 1px #00000010;transition:transform .5s ease}
+.website-view{position:absolute;left:50%;top:50%;transform:translate(-50%,-40%);padding:12px 20px;border-radius:30px;background:var(--ink);color:var(--paper,#fff);font-size:13px;opacity:0;transition:opacity .2s,transform .2s;white-space:nowrap}
+.website-card-preview:hover .website-view,.website-card-preview:focus-visible .website-view{opacity:1;transform:translate(-50%,-50%)}
+.website-card-preview:hover img{transform:scale(1.025)}
+.website-card-bottom{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:20px 10px 4px}
+.website-card-bottom h3{font-size:18px;font-weight:500;margin:0;letter-spacing:-.025em}
+.website-card-bottom>span{font-size:12px;color:var(--muted);border-left:1px solid var(--line);padding-left:12px}
+.website-card-bottom>a{margin-left:auto;font-size:22px}
+[data-theme="dark"] .website-card{background:#111416;border-color:#ffffff0c}
+[data-theme="dark"] .website-card-preview{background:#171b1d}
+[data-theme="dark"] .website-card .project-status{color:#79dda1}
+@media(max-width:760px){.other-works{padding-top:32px;padding-bottom:48px}.website-grid{grid-template-columns:1fr;gap:20px}.website-card{padding:14px;border-radius:26px}.website-card-preview{border-radius:18px;padding:24px 16px 0;aspect-ratio:1.2}.website-card-top{padding-inline:5px}.website-card-bottom{padding-inline:5px}.website-card-bottom h3{font-size:17px}}
+@media(prefers-reduced-motion:reduce){.website-card-preview img,.website-view{transition:none}}
+.website-card-preview:has(.optiva-preview-video){padding:0;aspect-ratio:auto;display:block;line-height:0;border-radius:24px}
+.website-card-preview .optiva-preview-video{display:block;width:100%;height:auto;object-fit:contain;border-radius:inherit}
+.website-card-preview:has(.optiva-preview-video) .website-view{line-height:1.5}
+@media(max-width:760px){.website-card-preview:has(.optiva-preview-video){border-radius:18px}}
+.optiva-website-card{border-radius:18px}
+.website-card-preview:has(.optiva-preview-image){display:block;padding:0;aspect-ratio:auto;border-radius:10px}
+.website-card-preview .optiva-preview-image{width:100%;height:auto;object-fit:contain;border-radius:10px;box-shadow:none;transform:none}
+.website-card-preview:has(.optiva-preview-image):hover img{transform:none}
+.sendover-website-card{border-radius:18px}
+.website-card-preview:has(.sendover-other-image){display:block;padding:0;aspect-ratio:auto;border-radius:10px}
+.website-card-preview .sendover-other-image{width:100%;height:auto;object-fit:contain;border-radius:10px;box-shadow:none;transform:none}
+.website-card-preview:has(.sendover-other-image):hover img{transform:none}
+/* Raised screenshots, with room for the full image and its shadow. */
+.other-works .website-card{border-radius:18px}
+.other-works .website-card .website-card-preview{display:block;padding:24px;aspect-ratio:auto;border-radius:12px;overflow:visible;perspective:900px;line-height:0}
+.other-works .website-card .website-card-preview img{display:block;width:100%;height:auto;max-width:100%;object-fit:contain;border-radius:8px;box-shadow:0 2px 3px #00000008,0 12px 22px -8px #00000030,0 24px 38px -20px #00000035;transform:translateY(0) rotateX(0) rotateY(0);transition:transform .45s cubic-bezier(.22,1,.36,1),box-shadow .45s;will-change:transform}
+@media(hover:hover) and (pointer:fine){.other-works .website-card .website-card-preview:hover img{transform:translateY(-4px) rotateX(var(--preview-rx,0deg)) rotateY(var(--preview-ry,0deg));box-shadow:0 3px 5px #00000008,0 18px 28px -9px #00000038,0 30px 44px -20px #00000045}}
+.other-works .website-view{left:var(--preview-x,50%);top:var(--preview-y,50%);z-index:2;pointer-events:none;line-height:1.4;font-size:11px;padding:7px 12px;transform:translate(12px,12px);transition:opacity .18s;background:#287a50;color:#fff}
+.other-works .website-card-preview:hover .website-view{transform:translate(12px,12px)}
+.other-works .website-card-preview:focus-visible .website-view{left:50%;top:50%;transform:translate(-50%,-50%)}
+[data-theme="dark"] .other-works .website-card-preview img{box-shadow:0 2px 3px #0003,0 14px 24px -8px #0008,0 26px 40px -18px #0009}
+@media(max-width:760px){.other-works .website-card .website-card-preview{padding:16px}}
+@media(hover:none){.other-works .website-view{display:none}}
+@media(prefers-reduced-motion:reduce){.other-works .website-card .website-card-preview img{transition:none;transform:none!important}}
+.other-works .website-grid{display:flex;gap:24px;overflow-x:auto;scrollbar-width:none;padding:4px 0 24px;align-items:stretch}
+.website-grid::-webkit-scrollbar{display:none}
+.other-works .website-card{flex:0 0 calc((100% - 24px)/2);min-width:0}
+.other-works .website-card .long-site-preview img{height:260px;object-fit:cover;object-position:top}
+@media(max-width:760px){.other-works .website-card{flex-basis:88%}.other-works .website-card .long-site-preview img{height:220px}}
+.other-works .website-card .website-screenshot-preview img{height:auto;width:100%;object-fit:contain}
+.other-works .website-grid{cursor:grab;touch-action:pan-x pan-y}
+.other-works .website-grid.is-dragging{cursor:grabbing;user-select:none}
+.website-grid.is-dragging a{cursor:grabbing}
+.website-carousel-controls{display:flex;justify-content:flex-end;gap:10px;margin-top:4px}
+.website-carousel-controls button{width:42px;height:42px;border:1px solid var(--line);border-radius:50%;background:transparent;color:var(--ink);font:inherit;font-size:20px;cursor:pointer}
+.website-carousel-controls button:hover{background:color-mix(in srgb,var(--ink) 8%,transparent)}
+.website-carousel-controls{width:max-content;justify-content:center;gap:0;margin:16px auto 0;padding:8px 10px;border:1px solid var(--line);border-radius:999px;background:color-mix(in srgb,var(--paper,#fff) 85%,transparent);box-shadow:inset 0 1px 0 #ffffff20,0 3px 8px #0000000a}
+.website-carousel-controls button{display:grid;place-items:center;width:24px;height:28px;padding:0;border:0;border-radius:50%;font-size:0;background:transparent}
+.website-carousel-controls button:before{content:'';width:9px;height:9px;border-radius:50%;background:var(--muted);opacity:.3;transition:opacity .2s,transform .2s}
+.website-carousel-controls button.is-active:before{background:var(--ink);opacity:1;transform:scale(1.1)}
+.website-carousel-controls button:hover{background:transparent}
+.website-carousel-controls button:hover:before{opacity:.7}
+.website-carousel-controls button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.website-carousel-controls{padding:4px 10px}
+.website-carousel-controls button{height:22px}
+/* Shared compact pagination for all project carousels. */
+:is(.website-carousel-controls,.project-carousel-controls){display:flex;width:max-content;justify-content:center;align-items:center;gap:0;margin:16px auto 0;padding:3px 8px;border:1px solid var(--line);border-radius:999px;background:color-mix(in srgb,var(--paper,#fff) 85%,transparent);box-shadow:inset 0 1px 0 #ffffff20,0 3px 8px #0000000a}
+:is(.website-carousel-controls,.project-carousel-controls) button{display:grid;place-items:center;width:20px;height:16px;min-height:0;padding:0;border:0;border-radius:50%;background:transparent;color:var(--ink);font-size:0;cursor:pointer}
+:is(.website-carousel-controls,.project-carousel-controls) button:before{content:'';display:block;width:6px;height:6px;border-radius:50%;background:var(--muted);opacity:.3;transition:opacity .2s,transform .2s}
+:is(.website-carousel-controls,.project-carousel-controls) button.is-active:before{background:var(--ink);opacity:1;transform:scale(1.1)}
+:is(.website-carousel-controls,.project-carousel-controls) button:hover{background:transparent}
+:is(.website-carousel-controls,.project-carousel-controls) button:hover:before{opacity:.7}
+:is(.website-carousel-controls,.project-carousel-controls) button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
