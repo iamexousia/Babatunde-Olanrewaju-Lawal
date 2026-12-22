@@ -12,6 +12,16 @@ npm start
 
 Open http://localhost:3051. No dependencies or build step are required. Set PORT to use a different port.
 
+## Publish with Vercel
+
+Upload all this folder's contents to your GitHub repository, keeping index.html,
+vercel.json, the CSS/JS files, and assets/ together at the repository root.
+Import that repository into Vercel. Set Root Directory to the folder containing
+index.html (leave it at the repository root if you uploaded the contents there).
+The included vercel.json selects the Other framework preset, skips the build,
+and serves the project root. No Node server is needed on Vercel.
+Commit changes to main to trigger a new deployment.
+
 ## Publish with GitHub Pages
 
 1. Create a GitHub repository and upload this folder's contents, including the assets folder. Keep index.html at the repository root.
