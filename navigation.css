@@ -1,0 +1,7 @@
+/* Sticky homepage navigation with a frosted surface. */
+header:has(.nav-tools){position:sticky;top:0;z-index:100;margin:0;width:100%;padding-inline:var(--gutter);background:rgba(255,255,255,.76);-webkit-backdrop-filter:blur(20px) saturate(145%);backdrop-filter:blur(20px) saturate(145%);box-shadow:0 1px 0 rgba(20,25,22,.08),0 8px 24px -20px rgba(0,0,0,.24);isolation:isolate}
+header:has(.nav-tools)::after{left:0;right:0;background:rgba(125,140,132,.18)}
+[data-theme="dark"] header:has(.nav-tools){background:rgba(11,13,14,.76);box-shadow:0 1px 0 rgba(255,255,255,.07),0 8px 24px -20px rgba(0,0,0,.6)}
+main>section[id]{scroll-margin-top:110px}
+@media(max-width:850px){header:has(.nav-tools){height:82px;padding-inline:var(--gutter)}header:has(.nav-tools)>nav,header:has(.nav-tools)>nav.open{top:82px;height:calc(100dvh - 82px);background:rgba(255,255,255,.94);-webkit-backdrop-filter:blur(24px);backdrop-filter:blur(24px)}[data-theme="dark"] header:has(.nav-tools)>nav{background:rgba(11,13,14,.94)}main>section[id]{scroll-margin-top:100px}}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){header:has(.nav-tools){background:rgba(255,255,255,.97)}[data-theme="dark"] header:has(.nav-tools){background:rgba(11,13,14,.97)}}

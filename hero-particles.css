@@ -1,0 +1,5 @@
+.hero:has(.hero-particles){position:relative;isolation:isolate;overflow:hidden}
+.hero-particles{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;user-select:none}
+.hero:has(.hero-particles)>.hero-top,.hero:has(.hero-particles)>.hero-name-scene{position:relative;z-index:1}
+
+:root:not([data-theme="dark"] ) .hero-particles{display:none}

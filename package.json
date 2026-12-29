@@ -1,0 +1,12 @@
+{
+  "name": "babatunde-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Product design and development portfolio",
+  "scripts": {
+    "start": "node server.cjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
