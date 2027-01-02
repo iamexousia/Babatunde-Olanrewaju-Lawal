@@ -1,8 +1,8 @@
 (() => {
-  const hero = document.querySelector('.hero');
+  const hero = document.querySelector('.contact-panel');
   if (!hero) return;
   const canvas = document.createElement('canvas');
-  canvas.className = 'hero-particles';
+  canvas.className = 'contact-particles';
   canvas.setAttribute('aria-hidden', 'true');
   hero.prepend(canvas);
   const context = canvas.getContext('2d');
@@ -23,7 +23,7 @@
       const x = ((p.x * width + Math.sin(phase) * 23 + time * p.drift) % (width + 40) + width + 40) % (width + 40) - 20;
       const y = p.y * height + Math.cos(phase * .75) * 22;
       const depth = .6 + .4 * Math.sin(phase * .55 + p.phase);
-      // Quieter near the opening copy; more visible around the glass ring.
+      // Keep particles restrained behind the contact copy.
       const opacity = p.opacity * (.5 + .5 * depth) * (y < height * .3 ? .55 : 1);
       context.globalAlpha = opacity;
       context.fillStyle = p.bright ? (dark ? '#ffffff' : '#111111') : (dark ? '#d9d9d9' : '#555555');
@@ -39,7 +39,7 @@
     const ratio = Math.min(devicePixelRatio || 1, 2);
     canvas.width = Math.round(width * ratio); canvas.height = Math.round(height * ratio);
     context.setTransform(ratio, 0, 0, ratio, 0, 0);
-    const count = Math.min(500, Math.max(150, Math.round(width * height / 1900)));
+    const count = Math.min(340, Math.max(110, Math.round(width * height / 2400)));
     particles = Array.from({ length: count }, (_, i) => ({
       x: sample(i * 8 + 1), y: sample(i * 8 + 2),
       radius: .65 + sample(i * 8 + 3) * 1.65,

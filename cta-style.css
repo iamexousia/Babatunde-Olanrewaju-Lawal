@@ -1,0 +1,8 @@
+/* Primary buttons: white surface. Secondary buttons: transparent and outlined. */
+:is(.hero-cta-primary,.about-actions .about-resume:not(.about-linkedin),.contact-invitation,.websites-more .websites-all-link,.website-view,.plan-it-live,.figma,.project-link,.scribbling-link){background:#fff!important;color:#111820!important;border:1px solid #dce0e4!important;border-radius:999px;box-shadow:none!important}
+:is(.hero-cta-primary,.about-actions .about-resume:not(.about-linkedin),.contact-invitation,.websites-more .websites-all-link,.website-view,.plan-it-live,.figma,.project-link,.scribbling-link):is(:hover,:active,:focus-visible){background:#fff!important;color:#111820!important}
+:is(.hero-cta-secondary,.about-linkedin,.contact-email),:is(.hero-cta-secondary,.about-linkedin,.contact-email):is(:hover,:active,:focus-visible){background:transparent!important;color:var(--ink)!important;border:1px solid var(--ink)!important;border-radius:999px;box-shadow:none!important}
+.hero-ctas .hero-cta-secondary{display:inline-flex;align-items:center;justify-content:center;padding:13px 23px;min-height:46px;text-decoration:none}
+.scribbling-link{padding:10px 16px;min-height:44px;line-height:1.4}
+:is(.plan-it-live,.figma){display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:12px 20px;text-decoration:none}
+:is(.hero-ctas a,.about-actions a,.contact-actions a,.websites-all-link,.plan-it-live,.figma,.project-link):focus-visible{outline:2px solid var(--brand-accent,#5294ff);outline-offset:4px}

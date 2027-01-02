@@ -1,0 +1,38 @@
+/* Suspended, two-sided profile pass inspired by a physical studio badge. */
+.contact-badge-scene{min-height:530px;padding-top:64px;perspective:1200px}
+.contact-badge-scene::before{content:'';position:absolute;top:0;left:-15%;width:130%;height:24px;border-bottom:1px solid #89939c70;border-radius:0 0 50% 45%;pointer-events:none}
+.contact-badge-motion{transform-origin:50% -90px;animation:contact-pass-sway 9s ease-in-out infinite}
+.contact-lanyard{width:2px;left:calc(50% - 1px);height:66px;bottom:calc(100% - 3px);background:linear-gradient(90deg,#8d969d,#c4ccd1);box-shadow:none}
+.contact-badge-clip{z-index:4;top:-7px;left:calc(50% - 8px);width:16px;height:13px;border:2px solid #adb7bd;border-radius:7px 7px 3px 3px;background:linear-gradient(90deg,#d3d9dc,#8c969d,#e8eced);box-shadow:0 2px 3px #0002;pointer-events:none}
+.contact-badge-clip::before{display:none}
+.contact-pass{position:relative;display:block;width:min(100%,310px);height:440px;padding:0;border:0;border-radius:20px;background:transparent;color:#17212c;font:inherit;text-align:left;cursor:pointer;perspective:1100px;-webkit-tap-highlight-color:transparent}
+.contact-pass:focus-visible{outline:2px solid var(--brand-accent);outline-offset:8px}
+.contact-pass-flipper{position:absolute;inset:0;display:block;transform-style:preserve-3d;animation:contact-pass-flip 16s cubic-bezier(.4,0,.2,1) infinite;transition:transform 1s cubic-bezier(.22,.7,.2,1)}
+.contact-badge.contact-pass-face{position:absolute;inset:0;display:flex;flex-direction:column;gap:12px;width:100%;height:100%;padding:20px 18px 16px;border:1px solid #ffffffb0;border-radius:20px;background:#f2f3f1;color:#17212c;box-shadow:0 22px 38px -20px #0008,inset 0 1px 1px #fff;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden;transform:rotateY(0deg)}
+.contact-pass-meta,.contact-pass-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:8px;line-height:1.4;letter-spacing:.12em;text-transform:uppercase;color:#73808a}
+.contact-pass-meta i{width:5px;height:5px;flex-shrink:0;border-radius:50%;background:var(--brand-accent)}
+.contact-pass .contact-badge-photo{display:block;flex:1;min-height:0;aspect-ratio:auto;border:0;border-radius:12px;box-shadow:none;background:#d9dee4}
+.contact-pass .contact-badge-photo img{display:block;object-position:50% 34%}
+.contact-pass .contact-badge-name{display:block;text-align:left;font-size:25px;letter-spacing:-.045em;line-height:1.15}
+.contact-pass .contact-badge-role{display:block;text-align:left;margin:-7px 0 0;background:transparent;color:#687580;font-size:11px;line-height:1.4}
+.contact-pass-footer{margin-top:3px;padding-top:11px;border-top:1px solid #17212c14;font-size:8px}
+.contact-pass-arrow{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#17212c;color:#fff;font-size:14px;letter-spacing:0}
+.contact-badge.contact-pass-back{transform:rotateY(180deg);background:radial-gradient(ellipse at 10% 10%,#c6eaff 0,transparent 60%),radial-gradient(ellipse at 90% 30%,#f4d3eb 0,transparent 65%),radial-gradient(ellipse at 15% 85%,#eceecb 0,transparent 65%),linear-gradient(135deg,#f0e8fb,#dcece8 55%,#d8ddf5);gap:22px}
+.contact-pass-back::after{content:'';position:absolute;inset:-40%;pointer-events:none;background:linear-gradient(115deg,transparent 35%,#ffffff40 49%,transparent 62%);transform:translateX(-15%);animation:contact-pass-sheen 8s ease-in-out infinite alternate;animation-play-state:var(--pass-play,running)}
+.contact-pass-back>*{position:relative;z-index:1}
+.contact-pass-back-heading{display:flex;align-items:center;gap:10px}
+.contact-pass-avatar{width:40px;height:40px;object-fit:cover;border-radius:50%;border:2px solid #ffffff80}
+.contact-pass-back-heading strong{display:block;font-size:17px;font-weight:600;line-height:1.3;letter-spacing:-.04em}
+.contact-pass-back-heading small{display:block;font-size:10px;color:#536375;margin-top:3px}
+.contact-pass-bio{display:block;font-size:20px;line-height:1.35;letter-spacing:-.04em;font-weight:500;margin:0}
+.contact-pass-skills{display:flex;flex-wrap:wrap;gap:7px}
+.contact-pass-skills span{padding:6px 9px;border:1px solid #ffffff80;border-radius:6px;background:#ffffff35;font-size:10px;line-height:1.2}
+.contact-pass-note{display:block;font-size:11px;line-height:1.6;color:#526174}
+.contact-pass-back .contact-pass-footer{margin-top:auto;letter-spacing:0;text-transform:none;overflow-wrap:anywhere;font-size:10px}
+.contact-pass.is-manual .contact-pass-flipper{animation:none;transform:rotateY(var(--pass-turn,0deg))}
+@media(hover:hover){.contact-pass:hover .contact-pass-flipper{animation-play-state:paused}.contact-pass:hover .contact-badge-photo img{filter:grayscale(0)}}
+@keyframes contact-pass-flip{0%,32%{transform:rotateY(0deg)}43%,69%{transform:rotateY(180deg)}82%,100%{transform:rotateY(360deg)}}
+@keyframes contact-pass-sway{0%,100%{transform:rotate(-2.5deg)}50%{transform:rotate(2.5deg)}}
+@keyframes contact-pass-sheen{from{transform:translateX(-15%) rotate(-6deg)}to{transform:translateX(15%) rotate(6deg)}}
+@media(max-width:760px){.contact-badge-scene{min-height:460px;padding-top:50px}.contact-badge-scene::before{left:-8%;width:116%;height:15px}.contact-lanyard{height:46px}.contact-badge-motion{transform-origin:50% -54px}.contact-pass{width:min(100%,278px);height:405px}.contact-badge.contact-pass-face{padding:18px 15px 14px;border-radius:18px}.contact-pass .contact-badge-name{font-size:23px}.contact-pass-bio{font-size:19px}.contact-badge.contact-pass-back{gap:19px}}
+@media(prefers-reduced-motion:reduce){.contact-badge-motion,.contact-pass-flipper,.contact-pass-back::after{animation:none;will-change:auto}.contact-pass-flipper{transition:none;transform:none}}

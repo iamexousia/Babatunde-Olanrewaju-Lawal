@@ -16,7 +16,7 @@ document.addEventListener('click',e=>{if(!e.target.closest('header'))closeMenu()
 const roles=['Framer Developer','Frontend Developer','Webflow Developer','Web Developer'];
 const current=document.querySelector('.current'),incoming=document.querySelector('.incoming'),motion=matchMedia('(prefers-reduced-motion: reduce)');
 let index=0,timer,animations=[];
-const roleWindow=document.querySelector('.window'),measure=document.createElement('span');measure.className='role-measure';measure.setAttribute('aria-hidden','true');roleWindow.append(measure);
+const roleWindow=document.querySelector('.window');if(!roleWindow||!current||!incoming)return;const measure=document.createElement('span');measure.className='role-measure';measure.setAttribute('aria-hidden','true');roleWindow.append(measure);
 function sizeRole(text){measure.textContent=text;roleWindow.style.width=Math.ceil(measure.getBoundingClientRect().width)+2+'px';}
 sizeRole(roles[index]);document.fonts.ready.then(()=>sizeRole(roles[index]));window.addEventListener('resize',()=>sizeRole(roles[index]));
 function reset(){clearTimeout(timer);animations.forEach(a=>a.cancel());animations=[];current.textContent=roles[index];sizeRole(roles[index]);}
@@ -27,6 +27,7 @@ motion.addEventListener('change',resume);document.addEventListener('visibilitych
 
 (() => {
   const heroName = document.querySelector('.name-marquee');
+  if (!heroName) return;
   const track = heroName.querySelector('.name-track');
   const name = heroName.querySelector('.name-group');
   const lens = heroName.querySelector('.name-lens');

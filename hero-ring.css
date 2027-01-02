@@ -41,3 +41,9 @@
 .hero:has(.hero-ring-scene) .hero-top{position:relative;z-index:2}
 .hero-name-scene:has(.hero-ring-scene){z-index:1}
 .hero:has(.hero-ring-scene) .hero-ctas a{position:relative;pointer-events:auto}
+
+/* Let the hero follow its content instead of filling tall laptop viewports. */
+.hero:has(.hero-ring-scene){height:auto;min-height:0;justify-content:flex-start;padding-bottom:clamp(12px,2vw,28px)}
+.hero-name-scene:has(.hero-ring-scene){height:auto;min-height:0;flex:0 0 auto;margin:0;padding:0}
+.hero-ring-scene{height:calc(340px * var(--hero-ring-scale,1) + 32px);margin-top:0}
+@media(max-width:760px){.hero:has(.hero-ring-scene){min-height:0;padding-bottom:16px}.hero-ring-scene{height:calc(340px * var(--hero-ring-scale,1) + 32px);margin-top:0}}
